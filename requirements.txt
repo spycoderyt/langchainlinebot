@@ -54,7 +54,7 @@ openapi-schema-pydantic==1.2.4
 packaging==23.1
 proto-plus==1.22.3
 protobuf==4.23.3
-pyasn1==0.5.0
+pyasn1==0.6.3
 pyasn1-modules==0.3.0
 pycparser==2.21
 pydantic==1.10.9
